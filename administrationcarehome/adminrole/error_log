@@ -1,0 +1,8 @@
+[07-Oct-2025 05:27:04 UTC] PHP Notice:  Undefined variable: is_api_request in /home8/carehomesurvey/administration.carehomesurvey.com/adminrole/adash.php on line 13
+[07-Oct-2025 05:27:05 UTC] PHP Notice:  Undefined variable: is_api_request in /home8/carehomesurvey/administration.carehomesurvey.com/adminrole/adash.php on line 13
+[07-Oct-2025 05:28:34 UTC] PHP Parse error:  syntax error, unexpected 'check' (T_STRING) in /home8/carehomesurvey/administration.carehomesurvey.com/adminrole/adash.php on line 23
+[07-Oct-2025 05:30:07 UTC] PHP Parse error:  syntax error, unexpected 'check' (T_STRING) in /home8/carehomesurvey/administration.carehomesurvey.com/adminrole/adash.php on line 26
+[07-Oct-2025 06:01:33 UTC] PHP Notice:  Undefined variable: is_api_request in /home8/carehomesurvey/administration.carehomesurvey.com/adminrole/adash.php on line 46
+[07-Oct-2025 06:01:34 UTC] PHP Notice:  Undefined variable: is_api_request in /home8/carehomesurvey/administration.carehomesurvey.com/adminrole/adash.php on line 46
+[07-Oct-2025 06:03:40 UTC] PHP Notice:  Undefined variable: is_api_request in /home8/carehomesurvey/administration.carehomesurvey.com/adminrole/adash.php on line 51
+[07-Oct-2025 06:03:40 UTC] PHP Notice:  Undefined variable: is_api_request in /home8/carehomesurvey/administration.carehomesurvey.com/adminrole/adash.php on line 51

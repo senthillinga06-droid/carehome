@@ -1,0 +1,1084 @@
+[20-Nov-2025 19:13:10 UTC] Creating table with SQL: 
+CREATE TABLE IF NOT EXISTS medication_audit (
+    id INT PRIMARY KEY AUTO_INCREMENT,
+    home_id INT,
+    resident_id INT NULL,
+    audit_month VARCHAR(50),
+    audit_date DATETIME DEFAULT CURR...
+[20-Nov-2025 19:13:10 UTC] Table created successfully or already exists
+[20-Nov-2025 19:36:44 UTC] Creating table with SQL: 
+CREATE TABLE IF NOT EXISTS medication_audit (
+    id INT PRIMARY KEY AUTO_INCREMENT,
+    home_id INT,
+    resident_id INT NULL,
+    audit_month VARCHAR(50),
+    audit_date DATETIME DEFAULT CURR...
+[20-Nov-2025 19:36:44 UTC] Table created successfully or already exists
+[20-Nov-2025 19:37:05 UTC] Creating table with SQL: 
+CREATE TABLE IF NOT EXISTS medication_audit (
+    id INT PRIMARY KEY AUTO_INCREMENT,
+    home_id INT,
+    resident_id INT NULL,
+    audit_month VARCHAR(50),
+    audit_date DATETIME DEFAULT CURR...
+[20-Nov-2025 19:37:05 UTC] Table created successfully or already exists
+[20-Nov-2025 19:38:27 UTC] Creating table with SQL: 
+CREATE TABLE IF NOT EXISTS medication_audit (
+    id INT PRIMARY KEY AUTO_INCREMENT,
+    home_id INT,
+    resident_id INT NULL,
+    audit_month VARCHAR(50),
+    audit_date DATETIME DEFAULT CURR...
+[20-Nov-2025 19:38:27 UTC] Table created successfully or already exists
+[20-Nov-2025 19:38:48 UTC] Creating table with SQL: 
+CREATE TABLE IF NOT EXISTS medication_audit (
+    id INT PRIMARY KEY AUTO_INCREMENT,
+    home_id INT,
+    resident_id INT NULL,
+    audit_month VARCHAR(50),
+    audit_date DATETIME DEFAULT CURR...
+[20-Nov-2025 19:38:48 UTC] Table created successfully or already exists
+[20-Nov-2025 19:39:47 UTC] Creating table with SQL: 
+CREATE TABLE IF NOT EXISTS medication_audit (
+    id INT PRIMARY KEY AUTO_INCREMENT,
+    home_id INT,
+    resident_id INT NULL,
+    audit_month VARCHAR(50),
+    audit_date DATETIME DEFAULT CURR...
+[20-Nov-2025 19:39:47 UTC] Table created successfully or already exists
+[20-Nov-2025 19:49:50 UTC] Creating table with SQL: 
+CREATE TABLE IF NOT EXISTS medication_audit (
+    id INT PRIMARY KEY AUTO_INCREMENT,
+    home_id INT,
+    resident_id INT NULL,
+    audit_month VARCHAR(50),
+    audit_date DATETIME DEFAULT CURR...
+[20-Nov-2025 19:49:50 UTC] Table created successfully or already exists
+[20-Nov-2025 19:50:05 UTC] Creating table with SQL: 
+CREATE TABLE IF NOT EXISTS medication_audit (
+    id INT PRIMARY KEY AUTO_INCREMENT,
+    home_id INT,
+    resident_id INT NULL,
+    audit_month VARCHAR(50),
+    audit_date DATETIME DEFAULT CURR...
+[20-Nov-2025 19:50:05 UTC] Table created successfully or already exists
+[20-Nov-2025 19:53:40 UTC] Creating table with SQL: 
+CREATE TABLE IF NOT EXISTS medication_audit (
+    id INT PRIMARY KEY AUTO_INCREMENT,
+    home_id INT,
+    resident_id INT NULL,
+    audit_month VARCHAR(50),
+    audit_date DATETIME DEFAULT CURR...
+[20-Nov-2025 19:53:40 UTC] Table created successfully or already exists
+[20-Nov-2025 19:54:29 UTC] Creating table with SQL: 
+CREATE TABLE IF NOT EXISTS medication_audit (
+    id INT PRIMARY KEY AUTO_INCREMENT,
+    home_id INT,
+    resident_id INT NULL,
+    audit_month VARCHAR(50),
+    audit_date DATETIME DEFAULT CURR...
+[20-Nov-2025 19:54:29 UTC] Table created successfully or already exists
+[20-Nov-2025 20:05:09 UTC] Creating table with SQL: 
+CREATE TABLE IF NOT EXISTS medication_audit (
+    id INT PRIMARY KEY AUTO_INCREMENT,
+    home_id INT,
+    resident_id INT NULL,
+    audit_month VARCHAR(50),
+    audit_date DATETIME DEFAULT CURR...
+[20-Nov-2025 20:05:09 UTC] Table created successfully or already exists
+[20-Nov-2025 20:05:23 UTC] Creating table with SQL: 
+CREATE TABLE IF NOT EXISTS medication_audit (
+    id INT PRIMARY KEY AUTO_INCREMENT,
+    home_id INT,
+    resident_id INT NULL,
+    audit_month VARCHAR(50),
+    audit_date DATETIME DEFAULT CURR...
+[20-Nov-2025 20:05:23 UTC] Table created successfully or already exists
+[20-Nov-2025 20:07:22 UTC] Creating table with SQL: 
+CREATE TABLE IF NOT EXISTS medication_audit (
+    id INT PRIMARY KEY AUTO_INCREMENT,
+    home_id INT,
+    resident_id INT NULL,
+    audit_month VARCHAR(50),
+    audit_date DATETIME DEFAULT CURR...
+[20-Nov-2025 20:07:22 UTC] Table created successfully or already exists
+[20-Nov-2025 20:07:36 UTC] Creating table with SQL: 
+CREATE TABLE IF NOT EXISTS medication_audit (
+    id INT PRIMARY KEY AUTO_INCREMENT,
+    home_id INT,
+    resident_id INT NULL,
+    audit_month VARCHAR(50),
+    audit_date DATETIME DEFAULT CURR...
+[20-Nov-2025 20:07:36 UTC] Table created successfully or already exists
+[20-Nov-2025 20:09:36 UTC] Creating table with SQL: 
+CREATE TABLE IF NOT EXISTS medication_audit (
+    id INT PRIMARY KEY AUTO_INCREMENT,
+    home_id INT,
+    resident_id INT NULL,
+    audit_month VARCHAR(50),
+    audit_date DATETIME DEFAULT CURR...
+[20-Nov-2025 20:09:36 UTC] Table created successfully or already exists
+[20-Nov-2025 20:09:46 UTC] Creating table with SQL: 
+CREATE TABLE IF NOT EXISTS medication_audit (
+    id INT PRIMARY KEY AUTO_INCREMENT,
+    home_id INT,
+    resident_id INT NULL,
+    audit_month VARCHAR(50),
+    audit_date DATETIME DEFAULT CURR...
+[20-Nov-2025 20:09:46 UTC] Table created successfully or already exists
+[20-Nov-2025 20:12:02 UTC] Creating table with SQL: 
+CREATE TABLE IF NOT EXISTS medication_audit (
+    id INT PRIMARY KEY AUTO_INCREMENT,
+    home_id INT,
+    resident_id INT NULL,
+    audit_month VARCHAR(50),
+    audit_date DATETIME DEFAULT CURR...
+[20-Nov-2025 20:12:02 UTC] Table created successfully or already exists
+[20-Nov-2025 20:12:02 UTC] REQUEST_METHOD: POST
+[20-Nov-2025 20:12:02 UTC] POST keys: home_id, resident_id, audit_month, A1, A2
+[20-Nov-2025 20:12:02 UTC] submit_medication_audit isset: NO
+[20-Nov-2025 20:12:11 UTC] Creating table with SQL: 
+CREATE TABLE IF NOT EXISTS medication_audit (
+    id INT PRIMARY KEY AUTO_INCREMENT,
+    home_id INT,
+    resident_id INT NULL,
+    audit_month VARCHAR(50),
+    audit_date DATETIME DEFAULT CURR...
+[20-Nov-2025 20:12:11 UTC] Table created successfully or already exists
+[20-Nov-2025 20:12:11 UTC] REQUEST_METHOD: POST
+[20-Nov-2025 20:12:11 UTC] POST keys: home_id, resident_id, audit_month
+[20-Nov-2025 20:12:11 UTC] submit_medication_audit isset: NO
+[20-Nov-2025 20:12:28 UTC] Creating table with SQL: 
+CREATE TABLE IF NOT EXISTS medication_audit (
+    id INT PRIMARY KEY AUTO_INCREMENT,
+    home_id INT,
+    resident_id INT NULL,
+    audit_month VARCHAR(50),
+    audit_date DATETIME DEFAULT CURR...
+[20-Nov-2025 20:12:28 UTC] Table created successfully or already exists
+[20-Nov-2025 20:12:28 UTC] REQUEST_METHOD: POST
+[20-Nov-2025 20:12:28 UTC] POST keys: home_id, resident_id, audit_month
+[20-Nov-2025 20:12:28 UTC] submit_medication_audit isset: NO
+[20-Nov-2025 20:12:46 UTC] Creating table with SQL: 
+CREATE TABLE IF NOT EXISTS medication_audit (
+    id INT PRIMARY KEY AUTO_INCREMENT,
+    home_id INT,
+    resident_id INT NULL,
+    audit_month VARCHAR(50),
+    audit_date DATETIME DEFAULT CURR...
+[20-Nov-2025 20:12:46 UTC] Table created successfully or already exists
+[20-Nov-2025 20:12:46 UTC] REQUEST_METHOD: POST
+[20-Nov-2025 20:12:46 UTC] POST keys: home_id, resident_id, audit_month, G1
+[20-Nov-2025 20:12:46 UTC] submit_medication_audit isset: NO
+[20-Nov-2025 20:14:14 UTC] Creating table with SQL: 
+CREATE TABLE IF NOT EXISTS medication_audit (
+    id INT PRIMARY KEY AUTO_INCREMENT,
+    home_id INT,
+    resident_id INT NULL,
+    audit_month VARCHAR(50),
+    audit_date DATETIME DEFAULT CURR...
+[20-Nov-2025 20:14:14 UTC] Table created successfully or already exists
+[20-Nov-2025 20:14:14 UTC] REQUEST_METHOD: POST
+[20-Nov-2025 20:14:14 UTC] POST keys: home_id, resident_id, audit_month, G1
+[20-Nov-2025 20:14:14 UTC] submit_medication_audit isset: NO
+[20-Nov-2025 20:14:14 UTC] Form submission detected!
+[20-Nov-2025 20:14:14 UTC] Audit submission - Home ID: 6, Resident ID: 32, Month: November 2025
+[20-Nov-2025 20:14:14 UTC] SQL: INSERT INTO medication_audit (home_id, resident_id, audit_month, auditor_id, A1, A2, B1, B2, B3, B4, B5, B6, C1, C2, C3, C4, C5, C6, C7, C8, C9, D1, D2, D3, D4, D5, D6, D7, D8, D9, D10, D11, D12, D13, D14, D15, D16, D17, D18, E1, E2, E3, E4, E5, E6, E7, E8, E9, E10, F1, F2, F3, F4, F5, F6, F7, F8, F9, F10, F11, F12, G1, G2, H1, H2, H3, H4, H5, I1, I2, I3, I4, I5, I6) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+[20-Nov-2025 20:14:14 UTC] Values count: 74
+[20-Nov-2025 20:14:14 UTC] Questions count: 70
+[20-Nov-2025 20:14:14 UTC] Bind types: iisissssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssss
+[20-Nov-2025 20:14:14 UTC] Types length: 74, Values count: 74
+[20-Nov-2025 20:14:33 UTC] Creating table with SQL: 
+CREATE TABLE IF NOT EXISTS medication_audit (
+    id INT PRIMARY KEY AUTO_INCREMENT,
+    home_id INT,
+    resident_id INT NULL,
+    audit_month VARCHAR(50),
+    audit_date DATETIME DEFAULT CURR...
+[20-Nov-2025 20:14:33 UTC] Table created successfully or already exists
+[20-Nov-2025 20:14:33 UTC] REQUEST_METHOD: POST
+[20-Nov-2025 20:14:33 UTC] POST keys: home_id, resident_id, audit_month, A1, A2, B2, I3
+[20-Nov-2025 20:14:33 UTC] submit_medication_audit isset: NO
+[20-Nov-2025 20:14:33 UTC] Form submission detected!
+[20-Nov-2025 20:14:33 UTC] Audit submission - Home ID: 2, Resident ID: 8, Month: November 2025
+[20-Nov-2025 20:14:33 UTC] SQL: INSERT INTO medication_audit (home_id, resident_id, audit_month, auditor_id, A1, A2, B1, B2, B3, B4, B5, B6, C1, C2, C3, C4, C5, C6, C7, C8, C9, D1, D2, D3, D4, D5, D6, D7, D8, D9, D10, D11, D12, D13, D14, D15, D16, D17, D18, E1, E2, E3, E4, E5, E6, E7, E8, E9, E10, F1, F2, F3, F4, F5, F6, F7, F8, F9, F10, F11, F12, G1, G2, H1, H2, H3, H4, H5, I1, I2, I3, I4, I5, I6) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+[20-Nov-2025 20:14:33 UTC] Values count: 74
+[20-Nov-2025 20:14:33 UTC] Questions count: 70
+[20-Nov-2025 20:14:33 UTC] Bind types: iisissssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssss
+[20-Nov-2025 20:14:33 UTC] Types length: 74, Values count: 74
+[20-Nov-2025 20:19:56 UTC] Creating table with SQL: 
+CREATE TABLE IF NOT EXISTS medication_audit (
+    id INT PRIMARY KEY AUTO_INCREMENT,
+    home_id INT,
+    resident_id INT NULL,
+    audit_month VARCHAR(50),
+    audit_date DATETIME DEFAULT CURR...
+[20-Nov-2025 20:19:56 UTC] Table created successfully or already exists
+[20-Nov-2025 20:19:56 UTC] REQUEST_METHOD: POST
+[20-Nov-2025 20:19:56 UTC] POST keys: home_id, resident_id, audit_month, A1, A2, I3
+[20-Nov-2025 20:19:56 UTC] submit_medication_audit isset: NO
+[20-Nov-2025 20:19:56 UTC] Audit submission - Home ID: 2, Resident ID: 7, Month: November 2025
+[20-Nov-2025 20:19:56 UTC] SQL: INSERT INTO medication_audit (home_id, resident_id, audit_month, auditor_id, A1, A2, B1, B2, B3, B4, B5, B6, C1, C2, C3, C4, C5, C6, C7, C8, C9, D1, D2, D3, D4, D5, D6, D7, D8, D9, D10, D11, D12, D13, D14, D15, D16, D17, D18, E1, E2, E3, E4, E5, E6, E7, E8, E9, E10, F1, F2, F3, F4, F5, F6, F7, F8, F9, F10, F11, F12, G1, G2, H1, H2, H3, H4, H5, I1, I2, I3, I4, I5, I6) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+[20-Nov-2025 20:19:56 UTC] Values count: 74
+[20-Nov-2025 20:19:56 UTC] Questions count: 70
+[20-Nov-2025 20:19:56 UTC] Bind types: iisissssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssss
+[20-Nov-2025 20:19:56 UTC] Types length: 74, Values count: 74
+[20-Nov-2025 20:20:27 UTC] Creating table with SQL: 
+CREATE TABLE IF NOT EXISTS medication_audit (
+    id INT PRIMARY KEY AUTO_INCREMENT,
+    home_id INT,
+    resident_id INT NULL,
+    audit_month VARCHAR(50),
+    audit_date DATETIME DEFAULT CURR...
+[20-Nov-2025 20:20:27 UTC] Table created successfully or already exists
+[20-Nov-2025 20:20:27 UTC] REQUEST_METHOD: GET
+[20-Nov-2025 20:20:27 UTC] POST keys: 
+[20-Nov-2025 20:20:27 UTC] submit_medication_audit isset: NO
+[20-Nov-2025 20:23:48 UTC] Creating table with SQL: 
+CREATE TABLE IF NOT EXISTS medication_audit (
+    id INT PRIMARY KEY AUTO_INCREMENT,
+    home_id INT,
+    resident_id INT NULL,
+    audit_month VARCHAR(50),
+    audit_date DATETIME DEFAULT CURR...
+[20-Nov-2025 20:23:48 UTC] Table created successfully or already exists
+[20-Nov-2025 20:23:48 UTC] REQUEST_METHOD: POST
+[20-Nov-2025 20:23:48 UTC] POST keys: home_id, resident_id, audit_month, A1, A2, B1, B2, B3, B4, B5, B6, C1, C2, C3, C4, C5, C6, C7, C8, C9, D1, D2, D3, D4, D5, D6, D7, D8, D9, D10, D11, D12, D13, D14, D15, D16, D17, D18, E1, E2, E3, E4, E5, E6, E7, E8, E9, E10, F1, F2, F3, F4, F5, F6, F7, F8, F9, F10, F11, F12, G1, G2, H1, H2, H3, H4, H5, I1, I2, I3, I4, I5, I6
+[20-Nov-2025 20:23:48 UTC] submit_medication_audit isset: NO
+[20-Nov-2025 20:23:48 UTC] Audit submission - Home ID: 6, Resident ID: 32, Month: November 2025
+[20-Nov-2025 20:23:48 UTC] SQL: INSERT INTO medication_audit (home_id, resident_id, audit_month, auditor_id, A1, A2, B1, B2, B3, B4, B5, B6, C1, C2, C3, C4, C5, C6, C7, C8, C9, D1, D2, D3, D4, D5, D6, D7, D8, D9, D10, D11, D12, D13, D14, D15, D16, D17, D18, E1, E2, E3, E4, E5, E6, E7, E8, E9, E10, F1, F2, F3, F4, F5, F6, F7, F8, F9, F10, F11, F12, G1, G2, H1, H2, H3, H4, H5, I1, I2, I3, I4, I5, I6) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+[20-Nov-2025 20:23:48 UTC] Values count: 74
+[20-Nov-2025 20:23:48 UTC] Questions count: 70
+[20-Nov-2025 20:23:48 UTC] Bind types: iisissssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssss
+[20-Nov-2025 20:23:48 UTC] Types length: 74, Values count: 74
+[20-Nov-2025 20:28:53 UTC] Creating table with SQL: 
+CREATE TABLE IF NOT EXISTS medication_audit (
+    id INT PRIMARY KEY AUTO_INCREMENT,
+    home_id INT,
+    resident_id INT NULL,
+    audit_month VARCHAR(50),
+    audit_date DATETIME DEFAULT CURR...
+[20-Nov-2025 20:28:53 UTC] Table created successfully or already exists
+[20-Nov-2025 20:28:53 UTC] REQUEST_METHOD: POST
+[20-Nov-2025 20:28:53 UTC] POST keys: home_id, resident_id, audit_month, A1, A2, B1, B2, B3, B4, B5, B6, C1, C2, C3, C4, C5, C6, C7, C8, C9, D1, D2, D3, D4, D5, D6, D7, D8, D9, D10, D11, D12, D13, D14, D15, D16, D17, D18, E1, E2, E3, E4, E5, E6, E7, E8, E9, E10, F1, F2, F3, F4, F5, F6, F7, F8, F9, F10, F11, F12, G1, G2, H1, H2, H3, H4, H5, I1, I2, I3, I4, I5, I6
+[20-Nov-2025 20:28:53 UTC] submit_medication_audit isset: NO
+[20-Nov-2025 20:28:53 UTC] Audit submission - Home ID: 6, Resident ID: 32, Month: November 2025
+[20-Nov-2025 20:28:53 UTC] SQL: INSERT INTO medication_audit (home_id, resident_id, audit_month, auditor_id, A1, A2, B1, B2, B3, B4, B5, B6, C1, C2, C3, C4, C5, C6, C7, C8, C9, D1, D2, D3, D4, D5, D6, D7, D8, D9, D10, D11, D12, D13, D14, D15, D16, D17, D18, E1, E2, E3, E4, E5, E6, E7, E8, E9, E10, F1, F2, F3, F4, F5, F6, F7, F8, F9, F10, F11, F12, G1, G2, H1, H2, H3, H4, H5, I1, I2, I3, I4, I5, I6) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+[20-Nov-2025 20:28:53 UTC] Values count: 74
+[20-Nov-2025 20:28:53 UTC] Questions count: 70
+[20-Nov-2025 20:28:53 UTC] Bind types: iisissssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssss
+[20-Nov-2025 20:28:53 UTC] Types length: 74, Values count: 74
+[20-Nov-2025 20:29:00 UTC] Creating table with SQL: 
+CREATE TABLE IF NOT EXISTS medication_audit (
+    id INT PRIMARY KEY AUTO_INCREMENT,
+    home_id INT,
+    resident_id INT NULL,
+    audit_month VARCHAR(50),
+    audit_date DATETIME DEFAULT CURR...
+[20-Nov-2025 20:29:00 UTC] Table created successfully or already exists
+[20-Nov-2025 20:29:00 UTC] REQUEST_METHOD: GET
+[20-Nov-2025 20:29:00 UTC] POST keys: 
+[20-Nov-2025 20:29:00 UTC] submit_medication_audit isset: NO
+[20-Nov-2025 20:31:50 UTC] Creating table with SQL: 
+CREATE TABLE IF NOT EXISTS medication_audit (
+    id INT PRIMARY KEY AUTO_INCREMENT,
+    home_id INT,
+    resident_id INT NULL,
+    audit_month VARCHAR(50),
+    audit_date DATETIME DEFAULT CURR...
+[20-Nov-2025 20:31:50 UTC] Table created successfully or already exists
+[20-Nov-2025 20:31:50 UTC] REQUEST_METHOD: POST
+[20-Nov-2025 20:31:50 UTC] POST keys: home_id, resident_id, audit_month, A1, A2, B1, B2, B3, B4, B5, B6, C1, C2, C3, C4, C5, C6, C7, C8, C9, D1, D2, D3, D4, D5, D6, D7, D8, D9, D10, D11, D12, D13, D14, D15, D16, D17, D18, E1, E2, E3, E4, E5, E6, E7, E8, E9, E10, F1, F2, F3, F4, F5, F6, F7, F8, F9, F10, F11, F12, G1, G2, H1, H2, H3, H4, H5, I1, I2, I3, I4, I5, I6
+[20-Nov-2025 20:31:50 UTC] submit_medication_audit isset: NO
+[20-Nov-2025 20:31:50 UTC] Audit submission - Home ID: 6, Resident ID: 39, Month: November 2025
+[20-Nov-2025 20:31:50 UTC] SQL: INSERT INTO medication_audit (home_id, resident_id, audit_month, auditor_id, A1, A2, B1, B2, B3, B4, B5, B6, C1, C2, C3, C4, C5, C6, C7, C8, C9, D1, D2, D3, D4, D5, D6, D7, D8, D9, D10, D11, D12, D13, D14, D15, D16, D17, D18, E1, E2, E3, E4, E5, E6, E7, E8, E9, E10, F1, F2, F3, F4, F5, F6, F7, F8, F9, F10, F11, F12, G1, G2, H1, H2, H3, H4, H5, I1, I2, I3, I4, I5, I6) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+[20-Nov-2025 20:31:50 UTC] Values count: 74
+[20-Nov-2025 20:31:50 UTC] Questions count: 70
+[20-Nov-2025 20:31:50 UTC] Bind types: iisissssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssss
+[20-Nov-2025 20:31:50 UTC] Types length: 74, Values count: 74
+[20-Nov-2025 20:32:45 UTC] Creating table with SQL: 
+CREATE TABLE IF NOT EXISTS medication_audit (
+    id INT PRIMARY KEY AUTO_INCREMENT,
+    home_id INT,
+    resident_id INT NULL,
+    audit_month VARCHAR(50),
+    audit_date DATETIME DEFAULT CURR...
+[20-Nov-2025 20:32:45 UTC] Table created successfully or already exists
+[20-Nov-2025 20:32:45 UTC] REQUEST_METHOD: POST
+[20-Nov-2025 20:32:45 UTC] POST keys: home_id, resident_id, audit_month, A1, A2, B1, B2, B3, B4, B5, B6, C1, C2, C3, C4, C5, C6, C7, C8, C9, D1, D2, D3, D4, D5, D6, D7, D8, D9, D10, D11, D12, D13, D14, D15, D16, D17, D18, E1, E2, E3, E4, E5, E6, E7, E8, E9, E10, F1, F2, F3, F4, F5, F6, F7, F8, F9, F10, F11, F12, G1, G2, H1, H2, H3, H4, H5, I1, I2, I3, I4, I5, I6
+[20-Nov-2025 20:32:45 UTC] submit_medication_audit isset: NO
+[20-Nov-2025 20:32:45 UTC] Audit submission - Home ID: 6, Resident ID: 39, Month: November 2025
+[20-Nov-2025 20:32:45 UTC] SQL: INSERT INTO medication_audit (home_id, resident_id, audit_month, auditor_id, A1, A2, B1, B2, B3, B4, B5, B6, C1, C2, C3, C4, C5, C6, C7, C8, C9, D1, D2, D3, D4, D5, D6, D7, D8, D9, D10, D11, D12, D13, D14, D15, D16, D17, D18, E1, E2, E3, E4, E5, E6, E7, E8, E9, E10, F1, F2, F3, F4, F5, F6, F7, F8, F9, F10, F11, F12, G1, G2, H1, H2, H3, H4, H5, I1, I2, I3, I4, I5, I6) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+[20-Nov-2025 20:32:45 UTC] Values count: 74
+[20-Nov-2025 20:32:45 UTC] Questions count: 70
+[20-Nov-2025 20:32:45 UTC] Bind types: iisissssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssss
+[20-Nov-2025 20:32:45 UTC] Types length: 74, Values count: 74
+[20-Nov-2025 20:32:47 UTC] Creating table with SQL: 
+CREATE TABLE IF NOT EXISTS medication_audit (
+    id INT PRIMARY KEY AUTO_INCREMENT,
+    home_id INT,
+    resident_id INT NULL,
+    audit_month VARCHAR(50),
+    audit_date DATETIME DEFAULT CURR...
+[20-Nov-2025 20:32:47 UTC] Table created successfully or already exists
+[20-Nov-2025 20:32:47 UTC] REQUEST_METHOD: POST
+[20-Nov-2025 20:32:47 UTC] POST keys: home_id, resident_id, audit_month, A1, A2, B1, B2, B3, B4, B5, B6, C1, C2, C3, C4, C5, C6, C7, C8, C9, D1, D2, D3, D4, D5, D6, D7, D8, D9, D10, D11, D12, D13, D14, D15, D16, D17, D18, E1, E2, E3, E4, E5, E6, E7, E8, E9, E10, F1, F2, F3, F4, F5, F6, F7, F8, F9, F10, F11, F12, G1, G2, H1, H2, H3, H4, H5, I1, I2, I3, I4, I5, I6
+[20-Nov-2025 20:32:47 UTC] submit_medication_audit isset: NO
+[20-Nov-2025 20:32:47 UTC] Audit submission - Home ID: 6, Resident ID: 39, Month: November 2025
+[20-Nov-2025 20:32:47 UTC] SQL: INSERT INTO medication_audit (home_id, resident_id, audit_month, auditor_id, A1, A2, B1, B2, B3, B4, B5, B6, C1, C2, C3, C4, C5, C6, C7, C8, C9, D1, D2, D3, D4, D5, D6, D7, D8, D9, D10, D11, D12, D13, D14, D15, D16, D17, D18, E1, E2, E3, E4, E5, E6, E7, E8, E9, E10, F1, F2, F3, F4, F5, F6, F7, F8, F9, F10, F11, F12, G1, G2, H1, H2, H3, H4, H5, I1, I2, I3, I4, I5, I6) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+[20-Nov-2025 20:32:47 UTC] Values count: 74
+[20-Nov-2025 20:32:47 UTC] Questions count: 70
+[20-Nov-2025 20:32:47 UTC] Bind types: iisissssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssss
+[20-Nov-2025 20:32:47 UTC] Types length: 74, Values count: 74
+[20-Nov-2025 20:32:49 UTC] Creating table with SQL: 
+CREATE TABLE IF NOT EXISTS medication_audit (
+    id INT PRIMARY KEY AUTO_INCREMENT,
+    home_id INT,
+    resident_id INT NULL,
+    audit_month VARCHAR(50),
+    audit_date DATETIME DEFAULT CURR...
+[20-Nov-2025 20:32:49 UTC] Table created successfully or already exists
+[20-Nov-2025 20:32:49 UTC] REQUEST_METHOD: POST
+[20-Nov-2025 20:32:49 UTC] POST keys: home_id, resident_id, audit_month, A1, A2, B1, B2, B3, B4, B5, B6, C1, C2, C3, C4, C5, C6, C7, C8, C9, D1, D2, D3, D4, D5, D6, D7, D8, D9, D10, D11, D12, D13, D14, D15, D16, D17, D18, E1, E2, E3, E4, E5, E6, E7, E8, E9, E10, F1, F2, F3, F4, F5, F6, F7, F8, F9, F10, F11, F12, G1, G2, H1, H2, H3, H4, H5, I1, I2, I3, I4, I5, I6
+[20-Nov-2025 20:32:49 UTC] submit_medication_audit isset: NO
+[20-Nov-2025 20:32:49 UTC] Audit submission - Home ID: 6, Resident ID: 39, Month: November 2025
+[20-Nov-2025 20:32:49 UTC] SQL: INSERT INTO medication_audit (home_id, resident_id, audit_month, auditor_id, A1, A2, B1, B2, B3, B4, B5, B6, C1, C2, C3, C4, C5, C6, C7, C8, C9, D1, D2, D3, D4, D5, D6, D7, D8, D9, D10, D11, D12, D13, D14, D15, D16, D17, D18, E1, E2, E3, E4, E5, E6, E7, E8, E9, E10, F1, F2, F3, F4, F5, F6, F7, F8, F9, F10, F11, F12, G1, G2, H1, H2, H3, H4, H5, I1, I2, I3, I4, I5, I6) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+[20-Nov-2025 20:32:49 UTC] Values count: 74
+[20-Nov-2025 20:32:49 UTC] Questions count: 70
+[20-Nov-2025 20:32:49 UTC] Bind types: iisissssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssss
+[20-Nov-2025 20:32:49 UTC] Types length: 74, Values count: 74
+[20-Nov-2025 20:47:06 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method mysqli_stmt::get_result() in /home8/carehomesurvey/my.carehomesurvey.com/adminrole/auditView.php:62
+Stack trace:
+#0 {main}
+  thrown in /home8/carehomesurvey/my.carehomesurvey.com/adminrole/auditView.php on line 62
+[20-Nov-2025 20:47:16 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method mysqli_stmt::get_result() in /home8/carehomesurvey/my.carehomesurvey.com/adminrole/auditView.php:62
+Stack trace:
+#0 {main}
+  thrown in /home8/carehomesurvey/my.carehomesurvey.com/adminrole/auditView.php on line 62
+[20-Nov-2025 20:51:45 UTC] Creating table with SQL: 
+CREATE TABLE IF NOT EXISTS medication_audit (
+    id INT PRIMARY KEY AUTO_INCREMENT,
+    home_id INT,
+    resident_id INT NULL,
+    audit_month VARCHAR(50),
+    audit_date DATETIME DEFAULT CURR...
+[20-Nov-2025 20:51:45 UTC] Table created successfully or already exists
+[20-Nov-2025 20:51:45 UTC] REQUEST_METHOD: GET
+[20-Nov-2025 20:51:45 UTC] POST keys: 
+[20-Nov-2025 20:51:45 UTC] submit_medication_audit isset: NO
+[20-Nov-2025 20:55:09 UTC] Creating table with SQL: 
+CREATE TABLE IF NOT EXISTS medication_audit (
+    id INT PRIMARY KEY AUTO_INCREMENT,
+    home_id INT,
+    resident_id INT NULL,
+    audit_month VARCHAR(50),
+    audit_date DATETIME DEFAULT CURR...
+[20-Nov-2025 20:55:09 UTC] Table created successfully or already exists
+[20-Nov-2025 20:55:09 UTC] REQUEST_METHOD: GET
+[20-Nov-2025 20:55:09 UTC] POST keys: 
+[20-Nov-2025 20:55:09 UTC] submit_medication_audit isset: NO
+[20-Nov-2025 21:00:40 UTC] Creating table with SQL: 
+CREATE TABLE IF NOT EXISTS medication_audit (
+    id INT PRIMARY KEY AUTO_INCREMENT,
+    home_id INT,
+    resident_id INT NULL,
+    audit_month VARCHAR(50),
+    audit_date DATETIME DEFAULT CURR...
+[20-Nov-2025 21:00:40 UTC] Table created successfully or already exists
+[20-Nov-2025 21:00:40 UTC] REQUEST_METHOD: GET
+[20-Nov-2025 21:00:40 UTC] POST keys: 
+[20-Nov-2025 21:00:40 UTC] submit_medication_audit isset: NO
+[20-Nov-2025 21:04:42 UTC] Creating table with SQL: 
+CREATE TABLE IF NOT EXISTS medication_audit (
+    id INT PRIMARY KEY AUTO_INCREMENT,
+    home_id INT,
+    resident_id INT NULL,
+    audit_month VARCHAR(50),
+    audit_date DATETIME DEFAULT CURR...
+[20-Nov-2025 21:04:42 UTC] Table created successfully or already exists
+[20-Nov-2025 21:04:42 UTC] REQUEST_METHOD: GET
+[20-Nov-2025 21:04:42 UTC] POST keys: 
+[20-Nov-2025 21:04:42 UTC] submit_medication_audit isset: NO
+[20-Nov-2025 21:07:15 UTC] Creating table with SQL: 
+CREATE TABLE IF NOT EXISTS medication_audit (
+    id INT PRIMARY KEY AUTO_INCREMENT,
+    home_id INT,
+    resident_id INT NULL,
+    audit_month VARCHAR(50),
+    audit_date DATETIME DEFAULT CURR...
+[20-Nov-2025 21:07:15 UTC] Table created successfully or already exists
+[20-Nov-2025 21:07:15 UTC] REQUEST_METHOD: POST
+[20-Nov-2025 21:07:15 UTC] POST keys: home_id, resident_id, audit_month, A1, A2, B1, B2, B3, B4, B5, B6, C1, C2, C3, C4, C5, C6, C7, C8, C9, D1, D2, D3, D4, D5, D6, D7, D8, D9, D10, D11, D12, D13, D14, D15, D16, D17, D18, E1, E2, E3, E4, E5, E6, E7, E8, E9, E10, F1, F2, F3, F4, F5, F6, F7, F8, F9, F10, F11, F12, G1, G2, H1, H2, H3, H4, H5, I1, I2, I3, I4, I5, I6
+[20-Nov-2025 21:07:15 UTC] submit_medication_audit isset: NO
+[20-Nov-2025 21:07:15 UTC] Audit submission - Home ID: 5, Resident ID: 27, Month: November 2025
+[20-Nov-2025 21:07:15 UTC] SQL: INSERT INTO medication_audit (home_id, resident_id, audit_month, auditor_id, A1, A2, B1, B2, B3, B4, B5, B6, C1, C2, C3, C4, C5, C6, C7, C8, C9, D1, D2, D3, D4, D5, D6, D7, D8, D9, D10, D11, D12, D13, D14, D15, D16, D17, D18, E1, E2, E3, E4, E5, E6, E7, E8, E9, E10, F1, F2, F3, F4, F5, F6, F7, F8, F9, F10, F11, F12, G1, G2, H1, H2, H3, H4, H5, I1, I2, I3, I4, I5, I6) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+[20-Nov-2025 21:07:15 UTC] Values count: 74
+[20-Nov-2025 21:07:15 UTC] Questions count: 70
+[20-Nov-2025 21:07:15 UTC] Bind types: iisissssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssss
+[20-Nov-2025 21:07:15 UTC] Types length: 74, Values count: 74
+[20-Nov-2025 21:17:34 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method mysqli_stmt::get_result() in /home8/carehomesurvey/my.carehomesurvey.com/adminrole/auditView.php:35
+Stack trace:
+#0 {main}
+  thrown in /home8/carehomesurvey/my.carehomesurvey.com/adminrole/auditView.php on line 35
+[20-Nov-2025 21:24:34 UTC] Creating table with SQL: 
+CREATE TABLE IF NOT EXISTS medication_audit (
+    id INT PRIMARY KEY AUTO_INCREMENT,
+    home_id INT,
+    resident_id INT NULL,
+    audit_month VARCHAR(50),
+    audit_date DATETIME DEFAULT CURR...
+[20-Nov-2025 21:24:34 UTC] Table created successfully or already exists
+[20-Nov-2025 21:24:34 UTC] REQUEST_METHOD: GET
+[20-Nov-2025 21:24:34 UTC] POST keys: 
+[20-Nov-2025 21:24:34 UTC] submit_medication_audit isset: NO
+[20-Nov-2025 21:54:52 UTC] PHP Fatal error:  Uncaught Error: Call to a member function bind_param() on bool in /home8/carehomesurvey/my.carehomesurvey.com/adminrole/auditView.php:66
+Stack trace:
+#0 {main}
+  thrown in /home8/carehomesurvey/my.carehomesurvey.com/adminrole/auditView.php on line 66
+[20-Nov-2025 21:55:46 UTC] Creating table with SQL: 
+CREATE TABLE IF NOT EXISTS medication_audit (
+    id INT PRIMARY KEY AUTO_INCREMENT,
+    home_id INT,
+    resident_id INT NULL,
+    audit_month VARCHAR(50),
+    audit_date DATETIME DEFAULT CURR...
+[20-Nov-2025 21:55:46 UTC] Table created successfully or already exists
+[20-Nov-2025 21:55:46 UTC] REQUEST_METHOD: GET
+[20-Nov-2025 21:55:46 UTC] POST keys: 
+[20-Nov-2025 21:55:46 UTC] submit_medication_audit isset: NO
+[20-Nov-2025 21:58:20 UTC] Creating table with SQL: 
+CREATE TABLE IF NOT EXISTS medication_audit (
+    id INT PRIMARY KEY AUTO_INCREMENT,
+    home_id INT,
+    resident_id INT NULL,
+    audit_month VARCHAR(50),
+    audit_date DATETIME DEFAULT CURR...
+[20-Nov-2025 21:58:20 UTC] Table created successfully or already exists
+[20-Nov-2025 21:58:20 UTC] REQUEST_METHOD: POST
+[20-Nov-2025 21:58:20 UTC] POST keys: home_id, resident_id, audit_month, A1, A2, B1, B2, B3, B4, B5, B6, C1, C2, C3, C4, C5, C6, C7, C8, C9, D1, D2, D3, D4, D5, D6, D7, D8, D9, D10, D11, D12, D13, D14, D15, D16, D17, D18, E1, E2, E3, E4, E5, E6, E7, E8, E9, E10, F1, F2, F3, F4, F5, F6, F7, F8, F9, F10, F11, F12, G1, G2, H1, H2, H3, H4, H5, I1, I2, I3, I4, I5, I6
+[20-Nov-2025 21:58:20 UTC] submit_medication_audit isset: NO
+[20-Nov-2025 21:58:20 UTC] Audit submission - Home ID: 6, Resident ID: 32, Month: October 2025
+[20-Nov-2025 21:58:20 UTC] SQL: INSERT INTO medication_audit (home_id, resident_id, audit_month, auditor_id, A1, A2, B1, B2, B3, B4, B5, B6, C1, C2, C3, C4, C5, C6, C7, C8, C9, D1, D2, D3, D4, D5, D6, D7, D8, D9, D10, D11, D12, D13, D14, D15, D16, D17, D18, E1, E2, E3, E4, E5, E6, E7, E8, E9, E10, F1, F2, F3, F4, F5, F6, F7, F8, F9, F10, F11, F12, G1, G2, H1, H2, H3, H4, H5, I1, I2, I3, I4, I5, I6) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+[20-Nov-2025 21:58:20 UTC] Values count: 74
+[20-Nov-2025 21:58:20 UTC] Questions count: 70
+[20-Nov-2025 21:58:20 UTC] Bind types: iisissssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssss
+[20-Nov-2025 21:58:20 UTC] Types length: 74, Values count: 74
+[21-Nov-2025 04:40:30 UTC] PHP Fatal error:  Uncaught Error: Call to a member function execute() on bool in /home8/carehomesurvey/my.carehomesurvey.com/adminrole/response.php:184
+Stack trace:
+#0 {main}
+  thrown in /home8/carehomesurvey/my.carehomesurvey.com/adminrole/response.php on line 184
+[21-Nov-2025 04:40:48 UTC] PHP Fatal error:  Uncaught Error: Call to a member function bind_param() on bool in /home8/carehomesurvey/my.carehomesurvey.com/adminrole/responseCount.php:269
+Stack trace:
+#0 {main}
+  thrown in /home8/carehomesurvey/my.carehomesurvey.com/adminrole/responseCount.php on line 269
+[21-Nov-2025 04:40:53 UTC] PHP Fatal error:  Uncaught Error: Call to a member function execute() on bool in /home8/carehomesurvey/my.carehomesurvey.com/adminrole/response.php:184
+Stack trace:
+#0 {main}
+  thrown in /home8/carehomesurvey/my.carehomesurvey.com/adminrole/response.php on line 184
+[21-Nov-2025 04:40:58 UTC] PHP Fatal error:  Uncaught Error: Call to a member function bind_param() on bool in /home8/carehomesurvey/my.carehomesurvey.com/adminrole/responseCount.php:269
+Stack trace:
+#0 {main}
+  thrown in /home8/carehomesurvey/my.carehomesurvey.com/adminrole/responseCount.php on line 269
+[21-Nov-2025 04:41:02 UTC] PHP Fatal error:  Uncaught Error: Call to a member function bind_param() on bool in /home8/carehomesurvey/my.carehomesurvey.com/adminrole/responseCount.php:269
+Stack trace:
+#0 {main}
+  thrown in /home8/carehomesurvey/my.carehomesurvey.com/adminrole/responseCount.php on line 269
+[21-Nov-2025 04:41:15 UTC] PHP Fatal error:  Uncaught Error: Call to a member function execute() on bool in /home8/carehomesurvey/my.carehomesurvey.com/adminrole/response.php:184
+Stack trace:
+#0 {main}
+  thrown in /home8/carehomesurvey/my.carehomesurvey.com/adminrole/response.php on line 184
+[21-Nov-2025 04:42:31 UTC] PHP Fatal error:  Uncaught Error: Call to a member function execute() on bool in /home8/carehomesurvey/my.carehomesurvey.com/adminrole/response.php:184
+Stack trace:
+#0 {main}
+  thrown in /home8/carehomesurvey/my.carehomesurvey.com/adminrole/response.php on line 184
+[21-Nov-2025 04:42:37 UTC] PHP Fatal error:  Uncaught Error: Call to a member function execute() on bool in /home8/carehomesurvey/my.carehomesurvey.com/adminrole/response.php:184
+Stack trace:
+#0 {main}
+  thrown in /home8/carehomesurvey/my.carehomesurvey.com/adminrole/response.php on line 184
+[21-Nov-2025 04:43:34 UTC] PHP Fatal error:  Uncaught Error: Call to a member function execute() on bool in /home8/carehomesurvey/my.carehomesurvey.com/adminrole/response.php:184
+Stack trace:
+#0 {main}
+  thrown in /home8/carehomesurvey/my.carehomesurvey.com/adminrole/response.php on line 184
+[21-Nov-2025 05:24:13 UTC] PHP Debug: Start=2025-09-01, Hours=40, Days=212, Calc=130.10410958904, Final=130.1
+[21-Nov-2025 05:49:48 UTC] PHP Debug: Start=2025-07-08, Hours=40, Days=267, Calc=163.85753424658, Final=163.86
+[21-Nov-2025 06:34:41 UTC] Creating table with SQL: 
+CREATE TABLE IF NOT EXISTS medication_audit (
+    id INT PRIMARY KEY AUTO_INCREMENT,
+    home_id INT,
+    resident_id INT NULL,
+    audit_month VARCHAR(50),
+    audit_date DATETIME DEFAULT CURR...
+[21-Nov-2025 06:34:41 UTC] Table created successfully or already exists
+[21-Nov-2025 06:34:41 UTC] REQUEST_METHOD: GET
+[21-Nov-2025 06:34:41 UTC] POST keys: 
+[21-Nov-2025 06:34:41 UTC] submit_medication_audit isset: NO
+[21-Nov-2025 06:37:28 UTC] Creating table with SQL: 
+CREATE TABLE IF NOT EXISTS medication_audit (
+    id INT PRIMARY KEY AUTO_INCREMENT,
+    home_id INT,
+    resident_id INT NULL,
+    audit_month VARCHAR(50),
+    audit_date DATETIME DEFAULT CURR...
+[21-Nov-2025 06:37:28 UTC] Table created successfully or already exists
+[21-Nov-2025 06:37:28 UTC] REQUEST_METHOD: POST
+[21-Nov-2025 06:37:28 UTC] POST keys: home_id, resident_id, audit_month, A1, A2, B1, B2, B3, B4, B5, B6, C1, C2, C3, C4, C5, C6, C7, C8, C9, D1, D2, D3, D5, E3, E6, E7, E9, F3, F4, F5, G1, G2, H3, H4, I3, I4, I5
+[21-Nov-2025 06:37:28 UTC] submit_medication_audit isset: NO
+[21-Nov-2025 06:37:28 UTC] Audit submission - Home ID: 1, Resident ID: , Month: November 2025
+[21-Nov-2025 06:37:28 UTC] SQL: INSERT INTO medication_audit (home_id, resident_id, audit_month, auditor_id, A1, A2, B1, B2, B3, B4, B5, B6, C1, C2, C3, C4, C5, C6, C7, C8, C9, D1, D2, D3, D4, D5, D6, D7, D8, D9, D10, D11, D12, D13, D14, D15, D16, D17, D18, E1, E2, E3, E4, E5, E6, E7, E8, E9, E10, F1, F2, F3, F4, F5, F6, F7, F8, F9, F10, F11, F12, G1, G2, H1, H2, H3, H4, H5, I1, I2, I3, I4, I5, I6) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+[21-Nov-2025 06:37:28 UTC] Values count: 74
+[21-Nov-2025 06:37:28 UTC] Questions count: 70
+[21-Nov-2025 06:37:28 UTC] Bind types: iisissssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssss
+[21-Nov-2025 06:37:28 UTC] Types length: 74, Values count: 74
+[21-Nov-2025 06:38:48 UTC] Creating table with SQL: 
+CREATE TABLE IF NOT EXISTS medication_audit (
+    id INT PRIMARY KEY AUTO_INCREMENT,
+    home_id INT,
+    resident_id INT NULL,
+    audit_month VARCHAR(50),
+    audit_date DATETIME DEFAULT CURR...
+[21-Nov-2025 06:38:48 UTC] Table created successfully or already exists
+[21-Nov-2025 06:38:48 UTC] REQUEST_METHOD: GET
+[21-Nov-2025 06:38:48 UTC] POST keys: 
+[21-Nov-2025 06:38:48 UTC] submit_medication_audit isset: NO
+[21-Nov-2025 08:06:44 UTC] Creating table with SQL: 
+CREATE TABLE IF NOT EXISTS medication_audit (
+    id INT PRIMARY KEY AUTO_INCREMENT,
+    home_id INT,
+    resident_id INT NULL,
+    audit_month VARCHAR(50),
+    audit_date DATETIME DEFAULT CURR...
+[21-Nov-2025 08:06:44 UTC] Table created successfully or already exists
+[21-Nov-2025 08:06:44 UTC] REQUEST_METHOD: GET
+[21-Nov-2025 08:06:44 UTC] POST keys: 
+[21-Nov-2025 08:06:44 UTC] submit_medication_audit isset: NO
+[21-Nov-2025 08:19:53 UTC] Creating table with SQL: 
+CREATE TABLE IF NOT EXISTS medication_audit (
+    id INT PRIMARY KEY AUTO_INCREMENT,
+    home_id INT,
+    resident_id INT NULL,
+    audit_month VARCHAR(50),
+    audit_date DATETIME DEFAULT CURR...
+[21-Nov-2025 08:19:53 UTC] Table created successfully or already exists
+[21-Nov-2025 08:19:53 UTC] REQUEST_METHOD: GET
+[21-Nov-2025 08:19:53 UTC] POST keys: 
+[21-Nov-2025 08:19:53 UTC] submit_medication_audit isset: NO
+[21-Nov-2025 08:20:26 UTC] Creating table with SQL: 
+CREATE TABLE IF NOT EXISTS medication_audit (
+    id INT PRIMARY KEY AUTO_INCREMENT,
+    home_id INT,
+    resident_id INT NULL,
+    audit_month VARCHAR(50),
+    audit_date DATETIME DEFAULT CURR...
+[21-Nov-2025 08:20:26 UTC] Table created successfully or already exists
+[21-Nov-2025 08:20:26 UTC] REQUEST_METHOD: GET
+[21-Nov-2025 08:20:26 UTC] POST keys: 
+[21-Nov-2025 08:20:26 UTC] submit_medication_audit isset: NO
+[21-Nov-2025 08:20:47 UTC] Creating table with SQL: 
+CREATE TABLE IF NOT EXISTS medication_audit (
+    id INT PRIMARY KEY AUTO_INCREMENT,
+    home_id INT,
+    resident_id INT NULL,
+    audit_month VARCHAR(50),
+    audit_date DATETIME DEFAULT CURR...
+[21-Nov-2025 08:20:47 UTC] Table created successfully or already exists
+[21-Nov-2025 08:20:47 UTC] REQUEST_METHOD: GET
+[21-Nov-2025 08:20:47 UTC] POST keys: 
+[21-Nov-2025 08:20:47 UTC] submit_medication_audit isset: NO
+[21-Nov-2025 08:21:51 UTC] Creating table with SQL: 
+CREATE TABLE IF NOT EXISTS medication_audit (
+    id INT PRIMARY KEY AUTO_INCREMENT,
+    home_id INT,
+    resident_id INT NULL,
+    audit_month VARCHAR(50),
+    audit_date DATETIME DEFAULT CURR...
+[21-Nov-2025 08:21:51 UTC] Table created successfully or already exists
+[21-Nov-2025 08:21:51 UTC] REQUEST_METHOD: GET
+[21-Nov-2025 08:21:51 UTC] POST keys: 
+[21-Nov-2025 08:21:51 UTC] submit_medication_audit isset: NO
+[21-Nov-2025 08:45:07 UTC] Creating table with SQL: 
+CREATE TABLE IF NOT EXISTS medication_audit (
+    id INT PRIMARY KEY AUTO_INCREMENT,
+    home_id INT,
+    resident_id INT NULL,
+    audit_month VARCHAR(50),
+    audit_date DATETIME DEFAULT CURR...
+[21-Nov-2025 08:45:07 UTC] Table created successfully or already exists
+[21-Nov-2025 08:45:07 UTC] REQUEST_METHOD: GET
+[21-Nov-2025 08:45:07 UTC] POST keys: 
+[21-Nov-2025 08:45:07 UTC] submit_medication_audit isset: NO
+[21-Nov-2025 08:49:11 UTC] PHP Fatal error:  Uncaught Error: Call to a member function execute() on bool in /home8/carehomesurvey/my.carehomesurvey.com/adminrole/response.php:184
+Stack trace:
+#0 {main}
+  thrown in /home8/carehomesurvey/my.carehomesurvey.com/adminrole/response.php on line 184
+[21-Nov-2025 08:49:22 UTC] PHP Fatal error:  Uncaught Error: Call to a member function execute() on bool in /home8/carehomesurvey/my.carehomesurvey.com/adminrole/response.php:184
+Stack trace:
+#0 {main}
+  thrown in /home8/carehomesurvey/my.carehomesurvey.com/adminrole/response.php on line 184
+[21-Nov-2025 08:49:32 UTC] PHP Fatal error:  Uncaught Error: Call to a member function execute() on bool in /home8/carehomesurvey/my.carehomesurvey.com/adminrole/response.php:184
+Stack trace:
+#0 {main}
+  thrown in /home8/carehomesurvey/my.carehomesurvey.com/adminrole/response.php on line 184
+[21-Nov-2025 09:15:42 UTC] Creating table with SQL: 
+CREATE TABLE IF NOT EXISTS medication_audit (
+    id INT PRIMARY KEY AUTO_INCREMENT,
+    home_id INT,
+    resident_id INT NULL,
+    audit_month VARCHAR(50),
+    audit_date DATETIME DEFAULT CURR...
+[21-Nov-2025 09:15:42 UTC] Table created successfully or already exists
+[21-Nov-2025 09:15:42 UTC] REQUEST_METHOD: GET
+[21-Nov-2025 09:15:42 UTC] POST keys: 
+[21-Nov-2025 09:15:42 UTC] submit_medication_audit isset: NO
+[21-Nov-2025 09:16:35 UTC] Creating table with SQL: 
+CREATE TABLE IF NOT EXISTS medication_audit (
+    id INT PRIMARY KEY AUTO_INCREMENT,
+    home_id INT,
+    resident_id INT NULL,
+    audit_month VARCHAR(50),
+    audit_date DATETIME DEFAULT CURR...
+[21-Nov-2025 09:16:35 UTC] Table created successfully or already exists
+[21-Nov-2025 09:16:35 UTC] REQUEST_METHOD: GET
+[21-Nov-2025 09:16:35 UTC] POST keys: 
+[21-Nov-2025 09:16:35 UTC] submit_medication_audit isset: NO
+[21-Nov-2025 09:36:48 UTC] Creating table with SQL: 
+CREATE TABLE IF NOT EXISTS medication_audit (
+    id INT PRIMARY KEY AUTO_INCREMENT,
+    home_id INT,
+    resident_id INT NULL,
+    audit_month VARCHAR(50),
+    audit_date DATETIME DEFAULT CURR...
+[21-Nov-2025 09:36:48 UTC] Table created successfully or already exists
+[21-Nov-2025 09:36:48 UTC] REQUEST_METHOD: GET
+[21-Nov-2025 09:36:48 UTC] POST keys: 
+[21-Nov-2025 09:36:48 UTC] submit_medication_audit isset: NO
+[21-Nov-2025 09:37:23 UTC] Creating table with SQL: 
+CREATE TABLE IF NOT EXISTS medication_audit (
+    id INT PRIMARY KEY AUTO_INCREMENT,
+    home_id INT,
+    resident_id INT NULL,
+    audit_month VARCHAR(50),
+    audit_date DATETIME DEFAULT CURR...
+[21-Nov-2025 09:37:23 UTC] Table created successfully or already exists
+[21-Nov-2025 09:37:23 UTC] REQUEST_METHOD: GET
+[21-Nov-2025 09:37:23 UTC] POST keys: 
+[21-Nov-2025 09:37:23 UTC] submit_medication_audit isset: NO
+[21-Nov-2025 09:59:34 UTC] Creating table with SQL: 
+CREATE TABLE IF NOT EXISTS medication_audit (
+    id INT PRIMARY KEY AUTO_INCREMENT,
+    home_id INT,
+    resident_id INT NULL,
+    audit_month VARCHAR(50),
+    audit_date DATETIME DEFAULT CURR...
+[21-Nov-2025 09:59:34 UTC] Table created successfully or already exists
+[21-Nov-2025 09:59:34 UTC] REQUEST_METHOD: GET
+[21-Nov-2025 09:59:34 UTC] POST keys: 
+[21-Nov-2025 09:59:34 UTC] submit_medication_audit isset: NO
+[21-Nov-2025 10:20:30 UTC] Creating table with SQL: 
+CREATE TABLE IF NOT EXISTS medication_audit (
+    id INT PRIMARY KEY AUTO_INCREMENT,
+    home_id INT,
+    resident_id INT NULL,
+    audit_month VARCHAR(50),
+    audit_date DATETIME DEFAULT CURR...
+[21-Nov-2025 10:20:30 UTC] Table created successfully or already exists
+[21-Nov-2025 10:20:30 UTC] REQUEST_METHOD: POST
+[21-Nov-2025 10:20:30 UTC] POST keys: home_id, resident_id, audit_month
+[21-Nov-2025 10:20:30 UTC] submit_medication_audit isset: NO
+[21-Nov-2025 10:20:30 UTC] Audit submission - Home ID: 6, Resident ID: , Month: November 2025
+[21-Nov-2025 10:20:30 UTC] SQL: INSERT INTO medication_audit (home_id, resident_id, audit_month, auditor_id, A1, A2, B1, B2, B3, B4, B5, B6, C1, C2, C3, C4, C5, C6, C7, C8, C9, D1, D2, D3, D4, D5, D6, D7, D8, D9, D10, D11, D12, D13, D14, D15, D16, D17, D18, E1, E2, E3, E4, E5, E6, E7, E8, E9, E10, F1, F2, F3, F4, F5, F6, F7, F8, F9, F10, F11, F12, G1, G2, H1, H2, H3, H4, H5, I1, I2, I3, I4, I5, I6) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+[21-Nov-2025 10:20:30 UTC] Values count: 74
+[21-Nov-2025 10:20:30 UTC] Questions count: 70
+[21-Nov-2025 10:20:30 UTC] Bind types: iisissssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssss
+[21-Nov-2025 10:20:30 UTC] Types length: 74, Values count: 74
+[21-Nov-2025 10:21:20 UTC] Creating table with SQL: 
+CREATE TABLE IF NOT EXISTS medication_audit (
+    id INT PRIMARY KEY AUTO_INCREMENT,
+    home_id INT,
+    resident_id INT NULL,
+    audit_month VARCHAR(50),
+    audit_date DATETIME DEFAULT CURR...
+[21-Nov-2025 10:21:20 UTC] Table created successfully or already exists
+[21-Nov-2025 10:21:20 UTC] REQUEST_METHOD: GET
+[21-Nov-2025 10:21:20 UTC] POST keys: 
+[21-Nov-2025 10:21:20 UTC] submit_medication_audit isset: NO
+[21-Nov-2025 10:23:00 UTC] Creating table with SQL: 
+CREATE TABLE IF NOT EXISTS medication_audit (
+    id INT PRIMARY KEY AUTO_INCREMENT,
+    home_id INT,
+    resident_id INT NULL,
+    audit_month VARCHAR(50),
+    audit_date DATETIME DEFAULT CURR...
+[21-Nov-2025 10:23:00 UTC] Table created successfully or already exists
+[21-Nov-2025 10:23:00 UTC] REQUEST_METHOD: GET
+[21-Nov-2025 10:23:00 UTC] POST keys: 
+[21-Nov-2025 10:23:00 UTC] submit_medication_audit isset: NO
+[21-Nov-2025 10:26:37 UTC] Creating table with SQL: 
+CREATE TABLE IF NOT EXISTS medication_audit (
+    id INT PRIMARY KEY AUTO_INCREMENT,
+    home_id INT,
+    resident_id INT NULL,
+    audit_month VARCHAR(50),
+    audit_date DATETIME DEFAULT CURR...
+[21-Nov-2025 10:26:37 UTC] Table created successfully or already exists
+[21-Nov-2025 10:26:37 UTC] REQUEST_METHOD: GET
+[21-Nov-2025 10:26:37 UTC] POST keys: 
+[21-Nov-2025 10:26:37 UTC] submit_medication_audit isset: NO
+[21-Nov-2025 10:35:02 UTC] Creating table with SQL: 
+CREATE TABLE IF NOT EXISTS medication_audit (
+    id INT PRIMARY KEY AUTO_INCREMENT,
+    home_id INT,
+    resident_id INT NULL,
+    audit_month VARCHAR(50),
+    audit_date DATETIME DEFAULT CURR...
+[21-Nov-2025 10:35:02 UTC] Table created successfully or already exists
+[21-Nov-2025 10:35:02 UTC] REQUEST_METHOD: GET
+[21-Nov-2025 10:35:02 UTC] POST keys: 
+[21-Nov-2025 10:35:02 UTC] submit_medication_audit isset: NO
+[21-Nov-2025 10:35:07 UTC] Creating table with SQL: 
+CREATE TABLE IF NOT EXISTS medication_audit (
+    id INT PRIMARY KEY AUTO_INCREMENT,
+    home_id INT,
+    resident_id INT NULL,
+    audit_month VARCHAR(50),
+    audit_date DATETIME DEFAULT CURR...
+[21-Nov-2025 10:35:07 UTC] Table created successfully or already exists
+[21-Nov-2025 10:35:07 UTC] REQUEST_METHOD: GET
+[21-Nov-2025 10:35:07 UTC] POST keys: 
+[21-Nov-2025 10:35:07 UTC] submit_medication_audit isset: NO
+[21-Nov-2025 10:37:01 UTC] Creating table with SQL: 
+CREATE TABLE IF NOT EXISTS medication_audit (
+    id INT PRIMARY KEY AUTO_INCREMENT,
+    home_id INT,
+    resident_id INT NULL,
+    audit_month VARCHAR(50),
+    audit_date DATETIME DEFAULT CURR...
+[21-Nov-2025 10:37:01 UTC] Table created successfully or already exists
+[21-Nov-2025 10:37:01 UTC] REQUEST_METHOD: GET
+[21-Nov-2025 10:37:01 UTC] POST keys: 
+[21-Nov-2025 10:37:01 UTC] submit_medication_audit isset: NO
+[21-Nov-2025 10:41:20 UTC] Creating table with SQL: 
+CREATE TABLE IF NOT EXISTS medication_audit (
+    id INT PRIMARY KEY AUTO_INCREMENT,
+    home_id INT,
+    resident_id INT NULL,
+    audit_month VARCHAR(50),
+    audit_date DATETIME DEFAULT CURR...
+[21-Nov-2025 10:41:20 UTC] Table created successfully or already exists
+[21-Nov-2025 10:41:20 UTC] REQUEST_METHOD: GET
+[21-Nov-2025 10:41:20 UTC] POST keys: 
+[21-Nov-2025 10:41:20 UTC] submit_medication_audit isset: NO
+[21-Nov-2025 10:44:16 UTC] Creating table with SQL: 
+CREATE TABLE IF NOT EXISTS medication_audit (
+    id INT PRIMARY KEY AUTO_INCREMENT,
+    home_id INT,
+    resident_id INT NULL,
+    audit_month VARCHAR(50),
+    audit_date DATETIME DEFAULT CURR...
+[21-Nov-2025 10:44:16 UTC] Table created successfully or already exists
+[21-Nov-2025 10:44:16 UTC] REQUEST_METHOD: GET
+[21-Nov-2025 10:44:16 UTC] POST keys: 
+[21-Nov-2025 10:44:16 UTC] submit_medication_audit isset: NO
+[21-Nov-2025 10:45:19 UTC] Creating table with SQL: 
+CREATE TABLE IF NOT EXISTS medication_audit (
+    id INT PRIMARY KEY AUTO_INCREMENT,
+    home_id INT,
+    resident_id INT NULL,
+    audit_month VARCHAR(50),
+    audit_date DATETIME DEFAULT CURR...
+[21-Nov-2025 10:45:19 UTC] Table created successfully or already exists
+[21-Nov-2025 10:45:19 UTC] REQUEST_METHOD: GET
+[21-Nov-2025 10:45:19 UTC] POST keys: 
+[21-Nov-2025 10:45:19 UTC] submit_medication_audit isset: NO
+[21-Nov-2025 10:45:39 UTC] Creating table with SQL: 
+CREATE TABLE IF NOT EXISTS medication_audit (
+    id INT PRIMARY KEY AUTO_INCREMENT,
+    home_id INT,
+    resident_id INT NULL,
+    audit_month VARCHAR(50),
+    audit_date DATETIME DEFAULT CURR...
+[21-Nov-2025 10:45:39 UTC] Table created successfully or already exists
+[21-Nov-2025 10:45:39 UTC] REQUEST_METHOD: GET
+[21-Nov-2025 10:45:39 UTC] POST keys: 
+[21-Nov-2025 10:45:39 UTC] submit_medication_audit isset: NO
+[21-Nov-2025 10:49:28 UTC] Creating table with SQL: 
+CREATE TABLE IF NOT EXISTS medication_audit (
+    id INT PRIMARY KEY AUTO_INCREMENT,
+    home_id INT,
+    resident_id INT NULL,
+    audit_month VARCHAR(50),
+    audit_date DATETIME DEFAULT CURR...
+[21-Nov-2025 10:49:28 UTC] Table created successfully or already exists
+[21-Nov-2025 10:49:28 UTC] REQUEST_METHOD: GET
+[21-Nov-2025 10:49:28 UTC] POST keys: 
+[21-Nov-2025 10:49:28 UTC] submit_medication_audit isset: NO
+[21-Nov-2025 11:01:15 UTC] Creating table with SQL: 
+CREATE TABLE IF NOT EXISTS medication_audit (
+    id INT PRIMARY KEY AUTO_INCREMENT,
+    home_id INT,
+    resident_id INT NULL,
+    audit_month VARCHAR(50),
+    audit_date DATETIME DEFAULT CURR...
+[21-Nov-2025 11:01:15 UTC] Table created successfully or already exists
+[21-Nov-2025 11:01:15 UTC] REQUEST_METHOD: GET
+[21-Nov-2025 11:01:15 UTC] POST keys: 
+[21-Nov-2025 11:01:15 UTC] submit_medication_audit isset: NO
+[21-Nov-2025 11:02:00 UTC] Creating table with SQL: 
+CREATE TABLE IF NOT EXISTS medication_audit (
+    id INT PRIMARY KEY AUTO_INCREMENT,
+    home_id INT,
+    resident_id INT NULL,
+    audit_month VARCHAR(50),
+    audit_date DATETIME DEFAULT CURR...
+[21-Nov-2025 11:02:00 UTC] Table created successfully or already exists
+[21-Nov-2025 11:02:00 UTC] REQUEST_METHOD: GET
+[21-Nov-2025 11:02:00 UTC] POST keys: 
+[21-Nov-2025 11:02:00 UTC] submit_medication_audit isset: NO
+[21-Nov-2025 11:11:48 UTC] Creating table with SQL: 
+CREATE TABLE IF NOT EXISTS medication_audit (
+    id INT PRIMARY KEY AUTO_INCREMENT,
+    home_id INT,
+    resident_id INT NULL,
+    audit_month VARCHAR(50),
+    audit_date DATETIME DEFAULT CURR...
+[21-Nov-2025 11:11:48 UTC] Table created successfully or already exists
+[21-Nov-2025 11:11:48 UTC] REQUEST_METHOD: GET
+[21-Nov-2025 11:11:48 UTC] POST keys: 
+[21-Nov-2025 11:11:48 UTC] submit_medication_audit isset: NO
+[22-Nov-2025 04:16:51 UTC] PHP Fatal error:  Uncaught Error: Call to a member function execute() on bool in /home8/carehomesurvey/my.carehomesurvey.com/adminrole/response.php:184
+Stack trace:
+#0 {main}
+  thrown in /home8/carehomesurvey/my.carehomesurvey.com/adminrole/response.php on line 184
+[22-Nov-2025 04:20:57 UTC] Creating table with SQL: 
+CREATE TABLE IF NOT EXISTS medication_audit (
+    id INT PRIMARY KEY AUTO_INCREMENT,
+    home_id INT,
+    resident_id INT NULL,
+    audit_month VARCHAR(50),
+    audit_date DATETIME DEFAULT CURR...
+[22-Nov-2025 04:20:57 UTC] Table created successfully or already exists
+[22-Nov-2025 04:20:57 UTC] REQUEST_METHOD: GET
+[22-Nov-2025 04:20:57 UTC] POST keys: 
+[22-Nov-2025 04:20:57 UTC] submit_medication_audit isset: NO
+[22-Nov-2025 04:22:12 UTC] Creating table with SQL: 
+CREATE TABLE IF NOT EXISTS medication_audit (
+    id INT PRIMARY KEY AUTO_INCREMENT,
+    home_id INT,
+    resident_id INT NULL,
+    audit_month VARCHAR(50),
+    audit_date DATETIME DEFAULT CURR...
+[22-Nov-2025 04:22:12 UTC] Table created successfully or already exists
+[22-Nov-2025 04:22:12 UTC] REQUEST_METHOD: GET
+[22-Nov-2025 04:22:12 UTC] POST keys: 
+[22-Nov-2025 04:22:12 UTC] submit_medication_audit isset: NO
+[22-Nov-2025 06:26:11 UTC] Creating table with SQL: 
+CREATE TABLE IF NOT EXISTS medication_audit (
+    id INT PRIMARY KEY AUTO_INCREMENT,
+    home_id INT,
+    resident_id INT NULL,
+    audit_month VARCHAR(50),
+    audit_date DATETIME DEFAULT CURR...
+[22-Nov-2025 06:26:11 UTC] Table created successfully or already exists
+[22-Nov-2025 06:26:11 UTC] REQUEST_METHOD: GET
+[22-Nov-2025 06:26:11 UTC] POST keys: 
+[22-Nov-2025 06:26:11 UTC] submit_medication_audit isset: NO
+[22-Nov-2025 06:26:16 UTC] Creating table with SQL: 
+CREATE TABLE IF NOT EXISTS medication_audit (
+    id INT PRIMARY KEY AUTO_INCREMENT,
+    home_id INT,
+    resident_id INT NULL,
+    audit_month VARCHAR(50),
+    audit_date DATETIME DEFAULT CURR...
+[22-Nov-2025 06:26:16 UTC] Table created successfully or already exists
+[22-Nov-2025 06:26:16 UTC] REQUEST_METHOD: GET
+[22-Nov-2025 06:26:16 UTC] POST keys: 
+[22-Nov-2025 06:26:16 UTC] submit_medication_audit isset: NO
+[22-Nov-2025 06:32:32 UTC] PHP Fatal error:  Uncaught Error: Call to a member function execute() on bool in /home8/carehomesurvey/my.carehomesurvey.com/adminrole/response.php:184
+Stack trace:
+#0 {main}
+  thrown in /home8/carehomesurvey/my.carehomesurvey.com/adminrole/response.php on line 184
+[22-Nov-2025 06:32:34 UTC] PHP Fatal error:  Uncaught Error: Call to a member function execute() on bool in /home8/carehomesurvey/my.carehomesurvey.com/adminrole/response.php:184
+Stack trace:
+#0 {main}
+  thrown in /home8/carehomesurvey/my.carehomesurvey.com/adminrole/response.php on line 184
+[22-Nov-2025 06:32:34 UTC] PHP Fatal error:  Uncaught Error: Call to a member function execute() on bool in /home8/carehomesurvey/my.carehomesurvey.com/adminrole/response.php:184
+Stack trace:
+#0 {main}
+  thrown in /home8/carehomesurvey/my.carehomesurvey.com/adminrole/response.php on line 184
+[22-Nov-2025 06:32:35 UTC] PHP Fatal error:  Uncaught Error: Call to a member function execute() on bool in /home8/carehomesurvey/my.carehomesurvey.com/adminrole/response.php:184
+Stack trace:
+#0 {main}
+  thrown in /home8/carehomesurvey/my.carehomesurvey.com/adminrole/response.php on line 184
+[22-Nov-2025 06:32:48 UTC] PHP Fatal error:  Uncaught Error: Call to a member function bind_param() on bool in /home8/carehomesurvey/my.carehomesurvey.com/adminrole/responseCount.php:269
+Stack trace:
+#0 {main}
+  thrown in /home8/carehomesurvey/my.carehomesurvey.com/adminrole/responseCount.php on line 269
+[22-Nov-2025 06:35:18 UTC] Creating table with SQL: 
+CREATE TABLE IF NOT EXISTS medication_audit (
+    id INT PRIMARY KEY AUTO_INCREMENT,
+    home_id INT,
+    resident_id INT NULL,
+    audit_month VARCHAR(50),
+    audit_date DATETIME DEFAULT CURR...
+[22-Nov-2025 06:35:18 UTC] Table created successfully or already exists
+[22-Nov-2025 06:35:18 UTC] REQUEST_METHOD: GET
+[22-Nov-2025 06:35:18 UTC] POST keys: 
+[22-Nov-2025 06:35:18 UTC] submit_medication_audit isset: NO
+[22-Nov-2025 21:53:09 UTC] Creating table with SQL: 
+CREATE TABLE IF NOT EXISTS medication_audit (
+    id INT PRIMARY KEY AUTO_INCREMENT,
+    home_id INT,
+    resident_id INT NULL,
+    audit_month VARCHAR(50),
+    audit_date DATETIME DEFAULT CURR...
+[22-Nov-2025 21:53:09 UTC] Table created successfully or already exists
+[22-Nov-2025 21:53:09 UTC] REQUEST_METHOD: GET
+[22-Nov-2025 21:53:09 UTC] POST keys: 
+[22-Nov-2025 21:53:09 UTC] submit_medication_audit isset: NO
+[22-Nov-2025 22:50:34 UTC] Creating table with SQL: 
+CREATE TABLE IF NOT EXISTS medication_audit (
+    id INT PRIMARY KEY AUTO_INCREMENT,
+    home_id INT,
+    resident_id INT NULL,
+    audit_month VARCHAR(50),
+    audit_date DATETIME DEFAULT CURR...
+[22-Nov-2025 22:50:34 UTC] Table created successfully or already exists
+[22-Nov-2025 22:50:34 UTC] REQUEST_METHOD: GET
+[22-Nov-2025 22:50:34 UTC] POST keys: 
+[22-Nov-2025 22:50:34 UTC] submit_medication_audit isset: NO
+[24-Nov-2025 05:14:45 UTC] Creating table with SQL: 
+CREATE TABLE IF NOT EXISTS medication_audit (
+    id INT PRIMARY KEY AUTO_INCREMENT,
+    home_id INT,
+    resident_id INT NULL,
+    audit_month VARCHAR(50),
+    audit_date DATETIME DEFAULT CURR...
+[24-Nov-2025 05:14:45 UTC] Table created successfully or already exists
+[24-Nov-2025 05:14:45 UTC] REQUEST_METHOD: GET
+[24-Nov-2025 05:14:45 UTC] POST keys: 
+[24-Nov-2025 05:14:45 UTC] submit_medication_audit isset: NO
+[24-Nov-2025 05:15:58 UTC] Creating table with SQL: 
+CREATE TABLE IF NOT EXISTS medication_audit (
+    id INT PRIMARY KEY AUTO_INCREMENT,
+    home_id INT,
+    resident_id INT NULL,
+    audit_month VARCHAR(50),
+    audit_date DATETIME DEFAULT CURR...
+[24-Nov-2025 05:15:58 UTC] Table created successfully or already exists
+[24-Nov-2025 05:15:58 UTC] REQUEST_METHOD: GET
+[24-Nov-2025 05:15:58 UTC] POST keys: 
+[24-Nov-2025 05:15:58 UTC] submit_medication_audit isset: NO
+[24-Nov-2025 05:22:52 UTC] Creating table with SQL: 
+CREATE TABLE IF NOT EXISTS medication_audit (
+    id INT PRIMARY KEY AUTO_INCREMENT,
+    home_id INT,
+    resident_id INT NULL,
+    audit_month VARCHAR(50),
+    audit_date DATETIME DEFAULT CURR...
+[24-Nov-2025 05:22:52 UTC] Table created successfully or already exists
+[24-Nov-2025 05:22:52 UTC] REQUEST_METHOD: GET
+[24-Nov-2025 05:22:52 UTC] POST keys: 
+[24-Nov-2025 05:22:52 UTC] submit_medication_audit isset: NO
+[24-Nov-2025 05:25:48 UTC] Creating table with SQL: 
+CREATE TABLE IF NOT EXISTS medication_audit (
+    id INT PRIMARY KEY AUTO_INCREMENT,
+    home_id INT,
+    resident_id INT NULL,
+    audit_month VARCHAR(50),
+    audit_date DATETIME DEFAULT CURR...
+[24-Nov-2025 05:25:48 UTC] Table created successfully or already exists
+[24-Nov-2025 05:25:48 UTC] REQUEST_METHOD: POST
+[24-Nov-2025 05:25:48 UTC] POST keys: home_id, resident_id, audit_month, A1, A2, B1, B2, B3, B4, B5, B6, C1, C2, C3, C4, C5, C6, C7, C8, C9, D1, D2, D3, D4, D5, D6, D7, D8, D9, D10, D11, D12, D13, D14, D15, D16, D17, D18, E1, E2, E3, E4, E5, E6, E7, E8, E9, E10, F1, F2, F3, F4, F5, F6, F7, F8, F9, F10, F11, F12, G1, G2, H1, H2, H3, H4, H5, I1, I2, I3, I4, I5, I6
+[24-Nov-2025 05:25:48 UTC] submit_medication_audit isset: NO
+[24-Nov-2025 05:25:48 UTC] Audit submission - Home ID: 6, Resident ID: 32, Month: May 2025
+[24-Nov-2025 05:25:48 UTC] SQL: INSERT INTO medication_audit (home_id, resident_id, audit_month, auditor_id, A1, A2, B1, B2, B3, B4, B5, B6, C1, C2, C3, C4, C5, C6, C7, C8, C9, D1, D2, D3, D4, D5, D6, D7, D8, D9, D10, D11, D12, D13, D14, D15, D16, D17, D18, E1, E2, E3, E4, E5, E6, E7, E8, E9, E10, F1, F2, F3, F4, F5, F6, F7, F8, F9, F10, F11, F12, G1, G2, H1, H2, H3, H4, H5, I1, I2, I3, I4, I5, I6) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+[24-Nov-2025 05:25:48 UTC] Values count: 74
+[24-Nov-2025 05:25:48 UTC] Questions count: 70
+[24-Nov-2025 05:25:48 UTC] Bind types: iisissssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssss
+[24-Nov-2025 05:25:48 UTC] Types length: 74, Values count: 74
+[24-Nov-2025 05:26:12 UTC] Creating table with SQL: 
+CREATE TABLE IF NOT EXISTS medication_audit (
+    id INT PRIMARY KEY AUTO_INCREMENT,
+    home_id INT,
+    resident_id INT NULL,
+    audit_month VARCHAR(50),
+    audit_date DATETIME DEFAULT CURR...
+[24-Nov-2025 05:26:12 UTC] Table created successfully or already exists
+[24-Nov-2025 05:26:12 UTC] REQUEST_METHOD: GET
+[24-Nov-2025 05:26:12 UTC] POST keys: 
+[24-Nov-2025 05:26:12 UTC] submit_medication_audit isset: NO
+[24-Nov-2025 09:45:04 UTC] Creating table with SQL: 
+CREATE TABLE IF NOT EXISTS medication_audit (
+    id INT PRIMARY KEY AUTO_INCREMENT,
+    home_id INT,
+    resident_id INT NULL,
+    audit_month VARCHAR(50),
+    audit_date DATETIME DEFAULT CURR...
+[24-Nov-2025 09:45:04 UTC] Table created successfully or already exists
+[24-Nov-2025 09:45:04 UTC] REQUEST_METHOD: GET
+[24-Nov-2025 09:45:04 UTC] POST keys: 
+[24-Nov-2025 09:45:04 UTC] submit_medication_audit isset: NO
+[24-Nov-2025 09:45:46 UTC] Creating table with SQL: 
+CREATE TABLE IF NOT EXISTS medication_audit (
+    id INT PRIMARY KEY AUTO_INCREMENT,
+    home_id INT,
+    resident_id INT NULL,
+    audit_month VARCHAR(50),
+    audit_date DATETIME DEFAULT CURR...
+[24-Nov-2025 09:45:46 UTC] Table created successfully or already exists
+[24-Nov-2025 09:45:46 UTC] REQUEST_METHOD: GET
+[24-Nov-2025 09:45:46 UTC] POST keys: 
+[24-Nov-2025 09:45:46 UTC] submit_medication_audit isset: NO
+[24-Nov-2025 09:57:05 UTC] Creating table with SQL: 
+CREATE TABLE IF NOT EXISTS medication_audit (
+    id INT PRIMARY KEY AUTO_INCREMENT,
+    home_id INT,
+    resident_id INT NULL,
+    audit_month VARCHAR(50),
+    audit_date DATETIME DEFAULT CURR...
+[24-Nov-2025 09:57:05 UTC] Table created successfully or already exists
+[24-Nov-2025 09:57:05 UTC] REQUEST_METHOD: POST
+[24-Nov-2025 09:57:05 UTC] POST keys: home_id, resident_id, audit_month
+[24-Nov-2025 09:57:05 UTC] submit_medication_audit isset: NO
+[24-Nov-2025 09:57:05 UTC] Audit submission - Home ID: 1, Resident ID: 3, Month: November 2025
+[24-Nov-2025 09:57:05 UTC] SQL: INSERT INTO medication_audit (home_id, resident_id, audit_month, auditor_id, A1, A2, B1, B2, B3, B4, B5, B6, C1, C2, C3, C4, C5, C6, C7, C8, C9, D1, D2, D3, D4, D5, D6, D7, D8, D9, D10, D11, D12, D13, D14, D15, D16, D17, D18, E1, E2, E3, E4, E5, E6, E7, E8, E9, E10, F1, F2, F3, F4, F5, F6, F7, F8, F9, F10, F11, F12, G1, G2, H1, H2, H3, H4, H5, I1, I2, I3, I4, I5, I6) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+[24-Nov-2025 09:57:05 UTC] Values count: 74
+[24-Nov-2025 09:57:05 UTC] Questions count: 70
+[24-Nov-2025 09:57:05 UTC] Bind types: iisissssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssss
+[24-Nov-2025 09:57:05 UTC] Types length: 74, Values count: 74
+[25-Nov-2025 06:21:01 UTC] Creating table with SQL: 
+CREATE TABLE IF NOT EXISTS medication_audit (
+    id INT PRIMARY KEY AUTO_INCREMENT,
+    home_id INT,
+    resident_id INT NULL,
+    audit_month VARCHAR(50),
+    audit_date DATETIME DEFAULT CURR...
+[25-Nov-2025 06:21:01 UTC] Table created successfully or already exists
+[25-Nov-2025 06:21:01 UTC] REQUEST_METHOD: GET
+[25-Nov-2025 06:21:01 UTC] POST keys: 
+[25-Nov-2025 06:21:01 UTC] submit_medication_audit isset: NO
+[04-Dec-2025 02:39:23 UTC] Creating table with SQL: 
+CREATE TABLE IF NOT EXISTS medication_audit (
+    id INT PRIMARY KEY AUTO_INCREMENT,
+    home_id INT,
+    resident_id INT NULL,
+    audit_month VARCHAR(50),
+    audit_date DATETIME DEFAULT CURR...
+[04-Dec-2025 02:39:23 UTC] Table created successfully or already exists
+[04-Dec-2025 02:39:23 UTC] REQUEST_METHOD: GET
+[04-Dec-2025 02:39:23 UTC] POST keys: 
+[04-Dec-2025 02:39:23 UTC] submit_medication_audit isset: NO
+[04-Dec-2025 02:40:01 UTC] Creating table with SQL: 
+CREATE TABLE IF NOT EXISTS medication_audit (
+    id INT PRIMARY KEY AUTO_INCREMENT,
+    home_id INT,
+    resident_id INT NULL,
+    audit_month VARCHAR(50),
+    audit_date DATETIME DEFAULT CURR...
+[04-Dec-2025 02:40:01 UTC] Table created successfully or already exists
+[04-Dec-2025 02:40:01 UTC] REQUEST_METHOD: GET
+[04-Dec-2025 02:40:01 UTC] POST keys: 
+[04-Dec-2025 02:40:01 UTC] submit_medication_audit isset: NO
+[05-Dec-2025 06:03:51 UTC] PHP Fatal error:  Uncaught Error: Call to a member function execute() on bool in /home8/carehomesurvey/my.carehomesurvey.com/adminrole/response.php:184
+Stack trace:
+#0 {main}
+  thrown in /home8/carehomesurvey/my.carehomesurvey.com/adminrole/response.php on line 184
